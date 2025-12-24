@@ -29,4 +29,4 @@
 - [ ] My changes generate no new warnings
 - [ ] New and existing tests pass locally
 
-**Ready for review?** @mention reviewer nếu cần
+**Ready for review?** @mention reviewer 

@@ -1,0 +1,40 @@
+2025-11-16 16:56:03.541 +07:00 [INF] Method one: 
+2025-11-16 16:56:03.739 +07:00 [INF] Total auhtors is: 6
+2025-11-16 16:56:03.888 +07:00 [INF] + Author is: Rhoda with Id is: 1
+2025-11-16 16:56:04.112 +07:00 [INF] + Author is: Ruth with Id is: 2
+2025-11-16 16:56:04.186 +07:00 [INF] + Author is: Sofia with Id is: 3
+2025-11-16 16:56:04.208 +07:00 [INF] + Author is: Ursula K. with Id is: 4
+2025-11-16 16:56:04.228 +07:00 [INF] + Author is: Hugh with Id is: 5
+2025-11-16 16:56:04.236 +07:00 [INF] + Author is: Isabelle with Id is: 6
+2025-11-16 16:56:04.254 +07:00 [INF] Method two:
+2025-11-16 16:56:04.351 +07:00 [INF] Total authors is: 2
+2025-11-16 16:56:04.353 +07:00 [INF] Author method two is: Ruth with Id is: 2
+2025-11-16 16:56:04.354 +07:00 [INF] Author method two is: Sofia with Id is: 3
+2025-11-16 16:56:04.355 +07:00 [INF] Method threee: 
+2025-11-16 16:56:04.391 +07:00 [INF]  Total authors is: 6
+2025-11-16 16:56:04.395 +07:00 [INF] + Author enumberation is: Rhoda with Id is: 1
+2025-11-16 16:56:04.396 +07:00 [INF] + Author enumberation is: Ruth with Id is: 2
+2025-11-16 16:56:04.397 +07:00 [INF] + Author enumberation is: Sofia with Id is: 3
+2025-11-16 16:56:04.398 +07:00 [INF] + Author enumberation is: Ursula K. with Id is: 4
+2025-11-16 16:56:04.399 +07:00 [INF] + Author enumberation is: Hugh with Id is: 5
+2025-11-16 16:56:04.400 +07:00 [INF] + Author enumberation is: Isabelle with Id is: 6
+2025-11-16 16:56:50.286 +07:00 [INF] Method one: 
+2025-11-16 16:56:50.309 +07:00 [INF] Total auhtors is: 6
+2025-11-16 16:56:50.311 +07:00 [INF] + Author is: Rhoda with Id is: 1
+2025-11-16 16:56:50.312 +07:00 [INF] + Author is: Ruth with Id is: 2
+2025-11-16 16:56:50.313 +07:00 [INF] + Author is: Sofia with Id is: 3
+2025-11-16 16:56:50.315 +07:00 [INF] + Author is: Ursula K. with Id is: 4
+2025-11-16 16:56:50.316 +07:00 [INF] + Author is: Hugh with Id is: 5
+2025-11-16 16:56:50.318 +07:00 [INF] + Author is: Isabelle with Id is: 6
+2025-11-16 16:56:50.319 +07:00 [INF] Method two:
+2025-11-16 16:56:50.355 +07:00 [INF] Total authors is: 2
+2025-11-16 16:56:50.357 +07:00 [INF] Author method two is: Ruth with Id is: 2
+2025-11-16 16:56:50.358 +07:00 [INF] Author method two is: Sofia with Id is: 3
+2025-11-16 16:56:50.359 +07:00 [INF] Method threee: 
+2025-11-16 16:56:50.377 +07:00 [INF]  Total authors is: 6
+2025-11-16 16:56:50.380 +07:00 [INF] + Author enumberation is: Rhoda with Id is: 1
+2025-11-16 16:56:50.381 +07:00 [INF] + Author enumberation is: Ruth with Id is: 2
+2025-11-16 16:56:50.382 +07:00 [INF] + Author enumberation is: Sofia with Id is: 3
+2025-11-16 16:56:50.383 +07:00 [INF] + Author enumberation is: Ursula K. with Id is: 4
+2025-11-16 16:56:50.384 +07:00 [INF] + Author enumberation is: Hugh with Id is: 5
+2025-11-16 16:56:50.385 +07:00 [INF] + Author enumberation: well come to gi hub

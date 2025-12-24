@@ -34,7 +34,7 @@
 2025-11-16 16:56:50.377 +07:00 [INF]  Total authors is: 6
 2025-11-16 16:56:50.380 +07:00 [INF] + Author enumberation is: Rhoda with Id is: 1
 2025-11-16 16:56:50.381 +07:00 [INF] + Author enumberation is: Ruth with Id is: 2
-2025-11-16 16:56:50.382 +07:00 [INF] + Author enumberation is: Sofia with Id is: 3
+2025-11-16 16:56:50.382 +07:00 [INF] + Author enumberation is: Sofia! with Id is: 3
 2025-11-16 16:56:50.383 +07:00 [INF] + Author enumberation go to test test to test!!!
 2025-11-16 16:56:50.384 +07:00 [INF] + Author enumberation is: Hugh with Id is: 5
 2025-11-16 16:56:50.385 +07:00 [INF] + Author enumberation: well come to gi hub
